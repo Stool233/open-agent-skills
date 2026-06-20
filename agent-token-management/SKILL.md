@@ -1,6 +1,6 @@
 ---
 name: agent-token-management
-description: Use when Codex needs to design, review, or plan token-efficient AI agent systems, agent runtimes, CLI agents, middleware, tool layers, prompt assembly, context compression, tool-output compression, prompt cache protection, output shaping, or overflow recovery. Triggers include reducing token cost, managing long context, handling huge tool outputs, compacting conversation history, preserving retrieval paths, avoiding prompt cache misses, or reviewing an Agent Harness for token efficiency. 中文触发包括：Agent token 节省、上下文管理、工具输出压缩、历史压缩、prompt cache、输出 token、溢出恢复、Agent 开发中的 token 设计审查。
+description: Use when Codex needs to design, review, or plan token-efficient AI agent systems, agent runtimes, CLI agents, middleware, tool layers, prompt assembly, context compression, tool-output compression, prompt cache protection, output shaping, or overflow recovery. Triggers include reducing token cost, managing long context, handling huge tool outputs, compacting conversation history, preserving retrieval paths, avoiding prompt cache misses, or reviewing an Agent Harness for token efficiency.
 ---
 
 # Agent Token Management
