@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Token Management"
+  short_description: "Design token-efficient agent systems"
+  default_prompt: "Use $agent-token-management to review an agent design and propose token-saving mechanisms."
